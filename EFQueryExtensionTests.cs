@@ -1,6 +1,5 @@
 using Grammophone.DataAccess.Tests.Cases;
 using Grammophone.DataAccess.Tests.Domain;
-using Grammophone.DataAccess.Tests.Domain.EntityFramework;
 using Microsoft.VisualStudio.TestTools.UnitTesting;
 
 namespace Grammophone.DataAccess.Tests.Cases.EntityFramework
@@ -16,7 +15,7 @@ namespace Grammophone.DataAccess.Tests.Cases.EntityFramework
 		/// <inheritdoc/>
 		protected override IMusicDomainContainer CreateDomainContainer()
 		{
-			return new EFTestDomainContainerAdapter(new EFTestDomainContainer("default"));
+			return EFTestFactory.CreateDomainContainer();
 		}
 
 		#endregion
