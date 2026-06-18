@@ -20,14 +20,13 @@ namespace Grammophone.DataAccess.Tests.Cases.EntityFramework
 		{
 			EnsureDataDirectory();
 
-			return new EFTestDomainContainerAdapter(new EFTestDomainContainer("default"));
+			return new EFMusicDomainContainerAdapter(new EFMusicDomainContainer("default"));
 		}
 
-		#endregion
-
-		#region Private methods
-
-		private static void EnsureDataDirectory()
+		/// <summary>
+		/// Ensure that <c>DataDirectory</c> points to the configured database scratchpad.
+		/// </summary>
+		public static void EnsureDataDirectory()
 		{
 			var appSetting = ConfigurationManager.AppSettings["dataDir"];
 			var baseDir = AppDomain.CurrentDomain.BaseDirectory;
