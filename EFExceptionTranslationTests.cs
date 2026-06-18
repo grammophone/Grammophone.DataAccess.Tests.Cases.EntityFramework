@@ -14,7 +14,7 @@ namespace Grammophone.DataAccess.Tests.Cases.EntityFramework
 		#region Protected methods
 
 		/// <inheritdoc/>
-		protected override ITestDomainContainer CreateDomainContainer()
+		protected override IMusicDomainContainer CreateDomainContainer()
 		{
 			return new EFTestDomainContainerAdapter(new EFTestDomainContainer("default"));
 		}
