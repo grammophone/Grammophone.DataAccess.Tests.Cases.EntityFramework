@@ -1,6 +1,7 @@
 using System;
 using System.Configuration;
 using System.IO;
+using Grammophone.DataAccess.EntityFramework;
 using Grammophone.DataAccess.Tests.Domain;
 using Grammophone.DataAccess.Tests.Domain.EntityFramework;
 
@@ -20,7 +21,12 @@ namespace Grammophone.DataAccess.Tests.Cases.EntityFramework
 		{
 			EnsureDataDirectory();
 
-			return new EFMusicDomainContainerAdapter(new EFMusicDomainContainer("default"));
+			var innerContainer = new EFMusicDomainContainer("default")
+			{
+				ExceptionTransformer = new SqlServerExceptionTransformer()
+			};
+
+			return new EFMusicDomainContainerAdapter(innerContainer);
 		}
 
 		/// <summary>
