@@ -1,4 +1,4 @@
-using System.Data.Entity;
+﻿using System.Data.Entity;
 using Grammophone.DataAccess.Tests.Cases;
 using Grammophone.DataAccess.Tests.Domain.EntityFramework;
 using Microsoft.VisualStudio.TestTools.UnitTesting;

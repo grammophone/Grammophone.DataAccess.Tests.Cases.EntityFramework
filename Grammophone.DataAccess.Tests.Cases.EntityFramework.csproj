@@ -1,4 +1,4 @@
-<Project Sdk="Microsoft.NET.Sdk">
+﻿<Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <ProjectGuid>{F201E38E-BA5E-46E5-9540-E4B91B51F9C5}</ProjectGuid>
     <TargetFramework>net472</TargetFramework>
